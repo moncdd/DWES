@@ -113,4 +113,9 @@ function consultarUsuarios($p_id = "")
     return $stmt->fetchAll();
 }
 
+function cerrarConn($stmt,$pdo)
+{
+    $stmt = null;
+    $pdo = null;
+}
 ?>
