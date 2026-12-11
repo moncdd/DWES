@@ -49,7 +49,7 @@ $tupla = consultar($offset,$mostrar);
         <?php if ($pag < $totalPaginas): ?>
             <a href="?pag=<?php echo $pag + 1; ?>&mostrar=<?php echo $mostrar; ?>">Siguiente</a>
         <?php endif; ?>
-        <form>
+        <form action="<?= $_SERVER["PHP_SELF"]; ?>" method="get">
             <label for="mostrar">Mostrar</label>
             <select name="mostrar">
                 <option value="10">10</option>
