@@ -2,6 +2,7 @@
 
 require_once(".env");
 
+
 /**
  * Crear conexión PDO
  */
@@ -54,5 +55,18 @@ function contarRegistros() {
     return $fila["total"];
 }
 
+function insertar($coche)
+{
+    $pdo = crearConexion();
 
+    $sql = "INSERT INTO coches (coche) VALUES (?)";
+
+    $stmt = $pdo->prepare($sql);
+
+    $stmt->bindValue(1, $coche);
+
+    return $stmt->execute();
+}
+
+//insertar("otro");
 ?>

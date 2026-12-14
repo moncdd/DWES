@@ -17,7 +17,7 @@ if($_SERVER["REQUEST_METHOD"] === "GET")
     {
         switch($_GET["opcion"])
         {
-            case "insertar": echo "controlador insert";
+            case "insertar": include_once("Coches-MVC\Controlador\Controlador-CochesInsertar.inc.php");
                              break;
             case "actualizar": echo "controlador actualizar";
                                break;   
@@ -30,6 +30,26 @@ if($_SERVER["REQUEST_METHOD"] === "GET")
         }
     }
     else include_once("Coches-MVC\Controlador\Controlador-CochesListar.inc.php");
+}
+else if($_SERVER["REQUEST_METHOD"] === "POST")
+{
+    
+    // Alternativa A: filtramos por la petición get pero recogemos las variables post
+    if(isset($_GET["opcion"]))
+    {
+        switch($_GET["opcion"])
+        {
+            case "insertar": include_once("Coches-MVC\Controlador\Controlador-CochesInsertar.inc.php");
+                             break;
+            default:  echo "Opción NO permitida";
+                      break;                                                                            
+        }
+    } // no contemplamos un post desde fuera de la lógica
+    /*
+    // Alñternativa B: filtramos en vez de por la URL, por los nombres submit de los formularios
+    if(isset($_POST["sbInsertar"]))
+        include_once("Coches-MVC\Controlador\Controlador-CochesInsertar.inc.php");
+    */
 }
 
 ?>

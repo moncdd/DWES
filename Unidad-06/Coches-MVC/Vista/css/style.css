@@ -1,0 +1,30 @@
+/* Estilo del menú */
+.menu {
+    background-color: #2c3e50;
+    padding: 10px;
+}
+
+/* Eliminar estilos de la lista */
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    gap: 10px;
+}
+
+/* Enlaces del menú */
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+/* Efecto al pasar el ratón */
+.menu a:hover {
+    background-color: #3498db;
+}

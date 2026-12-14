@@ -1,10 +1,4 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>Paginación</title>
-    </head>
-    <body>
+<?php include_once("Coches-MVC/Vista/template/header.inc.php"); ?>
         <table style="border: 1px solid black;">
             <tr style="border: 1px solid black;">
                 <th style="border: 1px solid black;">ID</th>
@@ -37,5 +31,4 @@
             </select>
             <input type="submit" name="enviar" value="enviar">
         </form>
-    </body>
-</html>        
+<?php include_once("Coches-MVC/Vista/template/footer.inc.php"); ?>
